@@ -1,16 +1,16 @@
 {
- "version": "10",
- "notes": "Gra sama sprawdza, czy jest nowsza wersja. Nowe tła menu i ikony w ramach z żelaznych cierni.",
+ "version": "11",
+ "notes": "Cała gra w nowym, rysunkowym stylu: grube kontury, mrok i gotyk. Nowe działka, potwory, krainy, menu i ikony.",
  "files": {
   "Horda.apk": {
-   "url": "https://raw.githubusercontent.com/szarak-32/horda-gra/wersja-10/Horda.apk",
-   "size": 96524955,
-   "sha256": "ee7568a2c9ae62e72c306f1ec66443c528e7cbab004e73694694c22beaa58d6a"
+   "url": "https://raw.githubusercontent.com/szarak-32/horda-gra/wersja-11/Horda.apk",
+   "size": 80784027,
+   "sha256": "32e4c688b4ce909662b8c211ea0d0fe6bba7a4de79342484a6714d3aa36306f1"
   },
   "Horda-Windows.zip": {
-   "url": "https://raw.githubusercontent.com/szarak-32/horda-gra/wersja-10/Horda-Windows.zip",
-   "size": 81364396,
-   "sha256": "158dc56003bdcb43449133dc80de1a252d7fe88b46d8fe6d1186a6737664b7f4"
+   "url": "https://raw.githubusercontent.com/szarak-32/horda-gra/wersja-11/Horda-Windows.zip",
+   "size": 65602843,
+   "sha256": "4816f003bb26fa692a5557d9be9ed76d26b0c0ec5e8181b0b32cd4416250ea02"
   }
  }
 }

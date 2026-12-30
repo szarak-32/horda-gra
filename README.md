@@ -4,8 +4,8 @@ Mroczna, gotycka obrona twierdzy przed hordami umarłych.
 
 ## Pobieranie
 
-- **Telefon z Androidem:** [Horda.apk](https://raw.githubusercontent.com/szarak-32/horda-gra/wersja-10/Horda.apk). Otwórz pobrany plik i pozwól na instalację, gdy telefon o to zapyta.
-- **Windows 10 i 11:** [Horda-Windows.zip](https://raw.githubusercontent.com/szarak-32/horda-gra/wersja-10/Horda-Windows.zip). Rozpakuj cały plik do zwykłego folderu, na przykład w Dokumentach, i uruchom `Horda.exe`. Gdy Windows pokaże niebieskie okno, kliknij „Więcej informacji”, a potem „Uruchom mimo to”. Gra nie ma płatnego podpisu cyfrowego.
+- **Telefon z Androidem:** [Horda.apk](https://raw.githubusercontent.com/szarak-32/horda-gra/wersja-11/Horda.apk). Otwórz pobrany plik i pozwól na instalację, gdy telefon o to zapyta.
+- **Windows 10 i 11:** [Horda-Windows.zip](https://raw.githubusercontent.com/szarak-32/horda-gra/wersja-11/Horda-Windows.zip). Rozpakuj cały plik do zwykłego folderu, na przykład w Dokumentach, i uruchom `Horda.exe`. Gdy Windows pokaże niebieskie okno, kliknij „Więcej informacji”, a potem „Uruchom mimo to”. Gra nie ma płatnego podpisu cyfrowego.
 
 ## Aktualizacje
 
