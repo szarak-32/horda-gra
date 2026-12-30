@@ -1,0 +1,16 @@
+{
+ "version": "10",
+ "notes": "Gra sama sprawdza, czy jest nowsza wersja. Nowe tła menu i ikony w ramach z żelaznych cierni.",
+ "files": {
+  "Horda.apk": {
+   "url": "https://raw.githubusercontent.com/szarak-32/horda-gra/wersja-10/Horda.apk",
+   "size": 96524955,
+   "sha256": "ee7568a2c9ae62e72c306f1ec66443c528e7cbab004e73694694c22beaa58d6a"
+  },
+  "Horda-Windows.zip": {
+   "url": "https://raw.githubusercontent.com/szarak-32/horda-gra/wersja-10/Horda-Windows.zip",
+   "size": 81364396,
+   "sha256": "158dc56003bdcb43449133dc80de1a252d7fe88b46d8fe6d1186a6737664b7f4"
+  }
+ }
+}
